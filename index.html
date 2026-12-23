@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- EDIT YOUR SEO METADATA HERE -->
+  <meta name="description" content="Data Analyst Portfolio showcasing SQL, Python, Power BI, Tableau, and Excel projects.">
+  <meta name="keywords" content="Data Analyst, SQL, Python, Power BI, Tableau, Excel, Business Intelligence, Portfolio">
+  <meta name="author" content="Amit pandey">
+  <title>Amit pandey | Data Analyst Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for Clean UI Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Ambient Glow Effects -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- EDIT YOUR BRAND / LOGO TEXT HERE -->
+      <a href="#home" class="logo">
+        Amit <span class="gradient-text">. Data Analyst</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- DAY / NIGHT THEME TOGGLE BUTTON -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Day and Night Mode" title="Switch Theme">
+        <span class="dual-symbol">
+          <i class="fas fa-sun"></i>
+          <span class="symbol-slash">/</span>
+          <i class="fas fa-moon"></i>
+        </span>
+      </button>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HERO SECTION ================= -->
+    <section id="home" class="hero section">
+            <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="badge">
+            <span class="pulse-dot"></span> Available for Data Analyst Roles
+          </div>
+
+          <!-- EDIT YOUR NAME HERE -->
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Amit Pandey</span>
+          </h1>
+
+          <!-- EDIT YOUR TITLE & TYPING TEXT IN script.js -->
+          <h2 class="hero-subtitle">
+            Data Analyst specializing in <span id="typing-text" class="typing-highlight"></span><span class="cursor">|</span>
+          </h2>
+
+          <!-- EDIT YOUR SHORT PROFESSIONAL INTRODUCTION HERE -->
+          <p class="hero-description">
+            Transforming raw, complex datasets into actionable business intelligence. Experienced in end-to-end data cleaning, exploratory data analysis, and executive dashboard storytelling using <strong>SQL, Python, Power BI,Tableau ,R programming  and Excel</strong>.
+          </p>
+
+          <!-- Core Hero Skill Pills -->
+          <div class="hero-tech-stack">
+            <span class="tech-pill"><i class="fas fa-database"></i> SQL</span>
+            <span class="tech-pill"><i class="fab fa-python"></i> Python</span>
+            <span class="tech-pill"><i class="fas fa-chart-bar"></i> Power BI</span>
+            <span class="tech-pill"><i class="fas fa-file-excel"></i> Excel</span>
+            <span class="tech-pill"><i class="fas fa-chart-pie"></i> Tableau</span>
+            <span class="tech-pill"><i class="fas fa-chart-area "></i> R Program</span>
+          </div>
+
+          <!-- CTA Buttons & Social Links -->
+          <div class="hero-actions">
+            <a href="Resume  2.pdf" download class="btn btn-primary">
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              View Projects <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- EDIT YOUR SOCIAL LINKS HERE -->
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/amit-pandey-064a69449?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/kumaramitpandey98-netizen" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:kumaramitpandey98@gmail.com" aria-label="Email" class="social-icon">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTOGRAPH -->
+        <div class="hero-image-wrapper reveal">
+          <div class="profile-card glass-card">
+            <div class="profile-glow"></div>
+            <img src="image.jpeg" alt="Amit pandeyProfile Photograph" class="profile-img" onerror="this.style.background='#111d35';">
+            <!-- FLOATING TAGS ON PHOTO -->
+            <span class="photo-tag photo-tag-top">
+              SQL • Python
+            </span>
+            <span class="photo-tag photo-tag-bottom">
+              Power BI • Excel
+            </span>
+          </div>
+
+          <!-- EDIT YOUR PHONE NUMBER & EMAIL HERE -->
+          <div class="profile-contact glass-card">
+            <a href="tel:+919065815949" class="profile-contact-item">
+              <i class="fas fa-phone"></i> +91 9065815949
+            </a>
+            <a href="mailto:kumaramitpandey98@gmail.com" class="profile-contact-item">
+              <i class="fas fa-envelope"></i> kumaramitpandey98@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME SECTION ================= -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Turning Data Into <span class="gradient-text">Strategic Decisions</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Narrative -->
+          <div class="about-text glass-card reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              Hi, I’m Amit Pandey, a Data Analyst who turns messy data into clear, actionable insights using SQL, Python, Power BI, and Excel,Power Bi, R programming. I build easy-to-understand dashboards and reports that help businesses make better decisions faster.
+            </p>
+          </div>
+
+          <!-- Right Column: Key Highlights -->
+          <div class="about-highlights">
+            <div class="highlight-card glass-card reveal">
+              <div class="highlight-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div>
+                <h4>Education Background</h4>
+                <p> Completed <strong>Data Analytics</strong>, <strong>NSIC</strong>, to master SQL, Excel, Power BI, python ,R programming and data storytelling.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card glass-card reveal">
+              <div class="highlight-icon"><i class="fas fa-brain"></i></div>
+              <div>
+                <h4>Analytical & Problem-Solving</h4>
+                <p>Skilled at cleaning messy data, finding hidden trends, and solving everyday business problems using SQL, Python, Excel, and Power BI. Able to break down complex numbers into simple answers that help teams make better decisions.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card glass-card reveal">
+              <div class="highlight-icon"><i class="fas fa-bullseye"></i></div>
+              <div>
+                <h4>Career Objective</h4>
+                <p>Seeking a Data Analyst or BI Analyst role where I can partner with cross-functional teams to solve high-impact business challenges.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. TECHNICAL SKILLS SECTION ================= -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Core Competencies</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills & Tools</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+            <h3>Excel</h3>
+            <p>Pivot Tables, XLOOKUP, Power Query, Macros, Financial Modeling & Dynamic Dashboards.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <h3>SQL</h3>
+            <p>Complex Joins,datasets, Subqueries, Create Database & Query Optimization.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <h3>Python</h3>
+            <p>Pandas, NumPy, Matplotlib, Seaborn.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-chart-column"></i></div>
+            <h3>Power BI</h3>
+            <p>DAX Calculations, Data Modeling, Data visualization,Dashboard ,Power Query  & Interactive Executive Reports.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+            <h3>Tableau</h3>
+            <p>Calculated Fields, Visualization,Dashboard, Storytelling & KPI Scorecards.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-r-project"></i></div>
+            <h3>R programming</h3>
+            <p>Data Manipulation, Data Cleaning, Statistical Analysis, Data Visualization,Exploratory Data Analysis (EDA)..</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-broom"></i></div>
+            <h3>Data Cleaning</h3>
+            <p>Handling Missing Values, Deduplication, Outlier Treatment, Data Standardization .</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon"><i class="fas fa-eye"></i></div>
+            <h3>Data Visualization</h3>
+            <p>Graphical representation of data and information using charts, graphs, maps, and dashboards to make data easy to understand, analyze, and interpret.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. MY PROJECTS SECTION ( 6 CARDS) ================= -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Data Projects</span></h2>
+          <p class="section-subtitle">Real-world analytical case studies, interactive dashboards, and data pipelines.</p>
+        </div>
+
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Projects (6)</button>
+          <button class="filter-btn" data-filter="powerbi">Power BI</button>
+          <button class="filter-btn" data-filter="sql">SQL</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="tableau">Tableau</button>
+          <button class="filter-btn" data-filter="excel">Excel</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- PROJECT 1 -->
+          <article class="project-card glass-card reveal" data-category="powerbi sql">
+            <div class="project-img-container">
+              <img src="power bi.jpeg" alt="Project 1 Screenshot" class="project-img" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tools">
+                <span class="tool-tag">Power BI</span>
+                <span class="tool-tag">SQL</span>
+                <span class="tool-tag">DAX</span>
+              </div>
+              <h3 class="project-title">Adani Reports & Sales Dashboard</h3>
+              <p class="project-desc">
+                i have analyzed sales, net profit, operating profit, tax, interest and depreciation. I have used KPI cards, bar charts, area charts and treemaps to visualize financial performance across different years. I have also added a year filter to make the dashboard interactive.
+              </p>
+            </div>
+          </article> 
+
+          <!-- PROJECT 2 -->
+          <article class="project-card glass-card reveal" data-category="python sql">
+            <div class="project-img-container">
+              <img src="eda.jpeg" alt="Project 2 Screenshot" class="project-img" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tools">
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">Pandas</span>
+                <span class="tool-tag">EDA</span>
+              </div>
+              <h3 class="project-title">Superstore Sales & Proft Analysis Dashboard</h3>
+              <p class="project-desc">
+                An interactive Power BI dashboard designed to analyze sales performance, profit trends, customer segments, payment modes, shipping methods, and regional sales.   </p>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project-card glass-card reveal" data-category="tableau">
+            <div class="project-img-container">
+              <img src="tableau.jpeg" alt="Project 3 Screenshot" class="project-img" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tools">
+                <span class="tool-tag">Tableau</span>
+                <span class="tool-tag">Data Visualization</span>
+                <span class="tool-tag">Excel</span>
+              </div>
+              <h3 class="project-title">HR Analytics Dashboard</h3>
+              <p class="project-desc">
+               Developed an interactive HR Analytics Dashboard to analyze employee demographics, age groups, gender distribution, monthly income, and training trends. Used charts and KPI cards to visualize workforce data and generate meaningful HR insights for better decision-making.  </p>
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+          <article class="project-card glass-card reveal" data-category="excel">
+            <div class="project-img-container">
+              <img src="excel.jpeg" alt="Project 4 Screenshot" class="project-img" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tools">
+                <span class="tool-tag">Excel</span>
+                <span class="tool-tag">Power Query</span>
+                <span class="tool-tag">Pivot Tables</span>
+              </div>
+              <h3 class="project-title">Retail Sales & Customer insights Dashboard</h3>
+              <p class="project-desc">
+                Analyze product performance, category-wise sales, customer demographics, store performance, payment methods, and monthly sales trends. Helps identify top-selling products and understand customer purchasing behavior for better business decisions.
+              </p>
+            </div>
+          </article>
+
+          <!-- PROJECT 5 -->
+          <article class="project-card glass-card reveal" data-category="powerbi python">
+            <div class="project-img-container">
+              <img src="python.jpeg" alt="Project 5  Screenshot" class="project-img" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tools">
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">Power BI</span>
+                <span class="tool-tag">Tableau</span>
+              </div>
+              <h3 class="project-title">Sales Performance & Business Analytics Dashboard</h3>
+              <p class="project-desc">
+                Analyze overall sales, profit, customer segments, city-wise performance, product sub-categories, shipping modes, and regional trends. It helps businesses identify profitable segments, track sales growth, and make data-driven decisions.
+              </p>
+            </div>
+          </article>
+
+          <!-- PROJECT 6 -->
+          <article class="project-card glass-card reveal" data-category="sql tableau">
+            <div class="project-img-container">
+              <img src="table.jpeg" alt="Project 6 Screenshot" class="project-img" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tools">
+                <span class="tool-tag">MYSQL</span>
+                <span class="tool-tag">Tableau</span>
+                <span class="tool-tag">Healthcare Data</span>
+              </div>
+              <h3 class="project-title">HR Employee Insights & Sales Analytics Dashboard</h3>
+              <p class="project-desc">
+                Analyze employee and business performance using KPI cards, monthly quantity trends, yearly category comparisons, sub-category analysis, and product sales details. Visualized Furniture and Technology performance to identify sales patterns and support data-driven business decisions.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. EDUCATION & CERTIFICATIONS SECTION ================= -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+        </div>
+
+        <div class="edu-cert-grid">
+          <!-- Column 1: Education -->
+          <div class="timeline-column reveal">
+            <h3 class="column-heading"><i class="fas fa-university"></i> Education</h3>
+            
+            <div class="timeline-card glass-card">
+              <span class="timeline-date">2022-2025</span>
+              <h4>Radha Govind University(Graduate)</h4>
+              <p class="institution"> Ranchi </p>
+              <p class="timeline-desc"> B.sc</p>
+            </div>
+          </div>
+          <div class="timeline-card glass-card">
+              <span class="timeline-date">April 2021</span>
+              <h4>Naval's National Academy (Class 12th)</h4>
+              <p class="institution">CBSE</p>
+              <p class="timeline-desc">Key Subjects: , Computer Science, Physics, Chemistry, Biology, English. Result: Pass.</p>
+            </div>
+          </div>
+
+          <!-- Column 2: Certifications -->
+          <div class="timeline-column reveal">
+            <h3 class="column-heading"><i class="fas fa-certificate"></i> Certifications</h3>
+
+            <!-- Column 2: Certifications -->
+          <div class="timeline-column reveal">
+           
+
+            <div class="timeline-card glass-card">
+              <span class="timeline-date">22 Jun 2026 – 17 Aug 2026</span>
+              <h4>Certificate in Advanced Excel</h4>
+              <p class="institution"> New Delhi</p>
+              <p class="timeline-desc">Successfully completed training excel & Ai</p>
+            </div>
+          </div>
+
+            <div class="timeline-card glass-card">
+              <span class="timeline-date">2026 – 2027</span>
+              <h4>Data Analyst </h4>
+              <p class="institution">The National Small Industries Corporation Ltd. (NSIC)</p>
+              <p class="timeline-desc">Currently pursuing hands-on training in data analysis, SQL, Excel, Python, Power bi , R programming and data visualization dashboards.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. RESUME BANNER SECTION ================= -->
+    <section id="resume" class="resume-banner section">
+      <div class="container">
+        <div class="resume-box glass-card reveal">
+          <div class="resume-info">
+            <span class="section-tag">Curriculum Vitae</span>
+            <h2>Ready to Review My Full Experience?</h2>
+            <p>Download my complete resume in PDF format for detailed work history, technical proficiencies, and project metrics.</p>
+          </div>
+          <div class="resume-action">
+            <a href="Resume  2.pdf" download class="btn btn-primary btn-large">
+              <i class="fas fa-file-pdf"></i> Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. CONTACT SECTION ================= -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect & <span class="gradient-text">Collaborate</span></h2>
+          <p class="section-subtitle">Open to full-time Data Analyst, Business Intelligence, and Product Analytics opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card glass-card reveal">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email Me</h3>
+            <p id="email-text">kumaramitpandey98@gmail.com</p>
+            <div class="contact-card-actions">
+              <a href="mailto:kumaramitpandey98@gmail.com" class="btn btn-secondary btn-sm">Send Email</a>
+              <button id="copy-email-btn" class="btn btn-outline btn-sm" title="Copy Email Address">
+                <i class="fas fa-copy"></i> Copy
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-card glass-card reveal">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/</p>
+            <div class="contact-card-actions">
+            <p>linkedin.com/in/amit-pandey-064a69449/</p>
+              <a href="https://www.linkedin.com/in/amit-pandey-064a69449?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                Connect on LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card glass-card reveal">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <h3>GitHub</h3>
+            <p>github.com/https://github.com/kumaramitpandey98-netizen</p>
+            <div class="contact-card-actions">
+              <a href="https://github.com/kumaramitpandey98-netizen" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                Explore Repositories
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>©️ <span id="current-year"></span> Amit Pandey. Built with precision & data-driven design.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
